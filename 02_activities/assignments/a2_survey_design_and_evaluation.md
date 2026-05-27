@@ -40,30 +40,74 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+This survey is designed to explore the reasons behind the increasing turnover among entry- and junior-level employees at a large technology company (a commom problem in Canada today). The findings will help identify areas affecting employee morale, workplace experience, and retention so the company can make improvements to increase long-term employee satisfaction, and help better ensure better rights for workers.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The target population includes all current and former entry- and lower-level employees at the company. The sampling frame would be created using company HR records containing information on employees currently working at the organization as well as those who resigned within the last year. The sampling units are individual employees, while the observational units are the completed survey responses collected from participants. A stratified random sampling approach would be appropriate to ensure employees from different departments and positions are represented fairly in the sample.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Overall, how satisfied were you with your experience working at the company?
+Very satisfied
+Satisfied
+Neutral
+Dissatisfied
+Very dissatisfied
+2. Which of the following best explains your decision to remain at or leave the company?
+Compensation and benefits
+Job stress or workload
+Management or supervision
+Limited advancement opportunities
+Work-life balance
+Company culture
+Other
+3. How would you rate the level of support you received from your supervisor?
+Excellent
+Good
+Average
+Poor
+Very poor
+4. Did you feel there were enough opportunities for professional growth within the company?
+Yes
+No
+Unsure
+5. How reasonable was your workload on a typical workday?
+Very reasonable
+Somewhat reasonable
+Neutral
+Somewhat unreasonable
+Very unreasonable
+6. How satisfied were you with your pay and benefits package?
+Very satisfied
+Satisfied
+Neutral
+Dissatisfied
+Very dissatisfied
+7. How would you describe the overall work environment at the company?
+Very positive
+Positive
+Neutral
+Negative
+Very negative
+8. Would you suggest this company to someone seeking employment?
+Yes
+No
+Maybe
+9. In your opinion, what changes could the company make to improve employee retention?
+Open-ended response
+10. If workplace improvements were introduced, how likely would you be to work for the company again in the future?
+Very likely
+Likely
+Neutral
+Unlikely
+Very unlikely
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +115,7 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+#The Canadian General Social Survey (GSS) on Giving, Volunteering, and Participating, 2018 (Cycle 33), was conducted by Statistics Canada to better understand how Canadians participate in their communities through activities such as volunteering, charitable giving, and civic engagement. The survey used a stratified probability sampling method to collect responses from a representative group of Canadians, with about 24,000 people participating. The target population included Canadians aged 15 and older living in the ten provinces, although people living in institutions and residents of the territories were not included. Statistics Canada used the Dwelling Universe File (DUF), a database of residential households, as the sampling frame for selecting participants. Data were collected between September 2018 and March 2019 using both telephone interviews (CATI) and online questionnaires. The survey had an overall response rate of approximately 41.9%. To make the results more representative of the Canadian population, Statistics Canada applied survey and bootstrap weights during analysis. After the data were collected, the responses went through several processing steps including coding, editing, validation, and consistency checks to improve accuracy. Missing or incomplete answers were handled using imputation and logical correction methods, and additional variables were created to support analysis. Like most surveys, there were several possible sources of error, including nonresponse bias, recall bias, sampling error, and social desirability bias, since respondents may overreport positive behaviours such as volunteering or donating. One important limitation is that the survey does not fully represent all Canadians because some groups, such as institutionalized individuals and territorial residents, were excluded. Since the survey relied on self-reported information, some responses may also be inaccurate or incomplete.
 ```
 
 ## Rubric
